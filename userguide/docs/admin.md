@@ -1,3 +1,22 @@
+## Troubleshooting and resetting
+
+If you ever need to restart from 0 (i.e. reset everything and drop existing data) you can do so by deleting the following files in the JAMS directory:
+
+```
+jams.tmp/
+jams.script
+jams.properties
+tomcat.8080/
+config.json
+keystore.jks
+jams.log
+tmpjar/
+jams.lck
+```
+
+This will reset the server to its original state and you will be able to run the configuration wizard again. Please make sure to shutdown the server before
+doing performing this operation.
+
 # Admin Guide
 
 By default Jams runs an embedded tomcat server visible on port 8080, however this is not practical for many reasons. This guide is designed
